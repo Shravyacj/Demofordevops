@@ -12,14 +12,14 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running lab1st.py...'
-                sh 'python3 lab1st.py'
+                bat 'python lab1st.py'
             }
         }
 
         stage('Code Stability Check') {
             steps {
                 echo 'Verifying pipeline execution...'
-                sh 'echo "Python script executed successfully!"'
+                bat 'echo "Python script executed successfully!"'
             }
         }
     }
